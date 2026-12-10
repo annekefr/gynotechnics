@@ -67,7 +67,7 @@ export default function Object1() {
     aria-label="Enlarge the Object 3 image"
   >
     <img
-      src={`${import.meta.env.BASE_URL}visuals/images/object3.jpeg`}
+      src={`${import.meta.env.BASE_URL}visuals/images/object1.jpeg`}
       alt="Object 3 // Hush"
     />
     <span className="image-gallery__hint">Click to enlarge</span>
