@@ -1,29 +1,29 @@
 @font-face {
   font-family: 'h1-font';
-  src: url('./visuals/fonts/lt_superior/LTSuperior-ThinItalic.ttf') format('truetype');
+  src: url('/visuals/fonts/lt_superior/LTSuperior-ThinItalic.ttf') format('truetype');
 }
 
 @font-face {
   font-family: 'body-font';
-  src: url('./visuals/fonts/MonoSpatial.ttf') format('truetype');
+  src: url('/visuals/fonts/MonoSpatial.ttf') format('truetype');
 }
 
 @font-face {
   font-family: 'header';
-  src: url('./visuals/fonts/lt_superior/LTSuperior-SemiBoldItalic.ttf') format('truetype');
+  src: url('/visuals/fonts/lt_superior/LTSuperior-SemiBoldItalic.ttf') format('truetype');
   font-weight: bold;
 }
 
 @font-face {
   font-family: 'h2-font';
-  src: url('./visuals/fonts/lt_superior/LTSuperior-SemiBoldItalic.ttf') format('truetype');
+  src: url('/visuals/fonts/lt_superior/LTSuperior-SemiBoldItalic.ttf') format('truetype');
   font-style: italic;
   font-weight: bold;
 }
 
 @font-face {
   font-family: 'mini';
-  src: url('./visuals/fonts/MonospaceTypewriter.ttf') format('truetype');
+  src: url('/visuals/fonts/MonospaceTypewriter.ttf') format('truetype');
 }
 
 :root {
