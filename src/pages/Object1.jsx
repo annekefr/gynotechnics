@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import Nav from "../components/Nav.jsx";
-import pills from "../../visuals/images/object1.jpeg";
 
 export default function Object1() {
     const [selectedImage, setSelectedImage] = useState(null);
@@ -60,13 +59,13 @@ export default function Object1() {
                   className="image-gallery__trigger"
                   type="button"
                   onClick={() => setSelectedImage({
-                    src: pills,
-        
+                    src: "/visuals/images/object1.jpeg",
+                    alt: "Object 1 image"
                   })}
                   aria-label="Enlarge the Object 1 image"
                 >
                   <img
-                    src={pills}
+                    src="/visuals/images/object1.jpeg"
                 
                   />
                   <span className="image-gallery__hint">Click to enlarge</span>
