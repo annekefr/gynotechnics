@@ -27,7 +27,7 @@ export default function Home() {
 
       {/* Image of the project */}
       <div className="home-left">
-        <img src= '${import.meta.env.BASE_URL}visuals/images/speculativeDesignCollage.png' alt="homepage" />
+        <img src= {'${import.meta.env.BASE_URL}visuals/images/speculativeDesignCollage.png'} alt="homepage" />
       </div>
 
       {/* Nav Bar */}
