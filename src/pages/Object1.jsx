@@ -53,24 +53,26 @@ export default function Object1() {
                 <Nav inline />
               </header>
         
-              <section className="image-gallery" aria-label="Object 1 images">
-                <button
-                  ref={triggerRef}
-                  className="image-gallery__trigger"
-                  type="button"
-                  onClick={() => setSelectedImage({
-                    src: "/visuals/images/object1.jpeg",
-                    alt: "Object 1 image"
-                  })}
-                  aria-label="Enlarge the Object 1 image"
-                >
-                  <img
-                    src="/visuals/images/object1.jpeg"
-                
-                  />
-                  <span className="image-gallery__hint">Click to enlarge</span>
-                </button>
-              </section>
+              <section className="image-gallery" aria-label="Object 3 images">
+  <button
+    ref={triggerRef}
+    className="image-gallery__trigger"
+    type="button"
+    onClick={() =>
+      setSelectedImage({
+        src: `${import.meta.env.BASE_URL}visuals/images/object1.jpeg`,
+        alt: "Object 3 // Hush",
+      })
+    }
+    aria-label="Enlarge the Object 3 image"
+  >
+    <img
+      src={`${import.meta.env.BASE_URL}visuals/images/object3.jpeg`}
+      alt="Object 3 // Hush"
+    />
+    <span className="image-gallery__hint">Click to enlarge</span>
+  </button>
+</section>
         
               <aside className="object-page__description">
                 <div>
