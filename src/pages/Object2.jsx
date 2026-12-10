@@ -31,8 +31,11 @@ export default function Object2() {
       </header>
 
       <section className="object-page__viewer" aria-label="Explore Object 2 in 3D">
-        <ModelViewer src="/models/object2.glb" height="min(68vh, 680px)" />
-      </section>
+  <ModelViewer
+    src={`${import.meta.env.BASE_URL}models/object2.glb`}
+    height="min(68vh, 680px)"
+  />
+</section>
 
       <aside className="object-page__description">
         <div>
